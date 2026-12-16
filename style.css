@@ -1,0 +1,183 @@
+/* Configurações gerais da página */
+
+ *{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Aparência principal */
+
+body {
+    background-color: #F5F0E8;
+    color: #40364A;
+    font-family: Arial,sans-serif;
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*login Como ainda não programamos a navegação, estamos usando section:first-child para selecionar somente a primeira seção, que é a tela de login.*/
+
+main section:first-child {
+    background-color: #FFFFFF;
+    width: 400px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(64,54,74,0.12);
+}
+
+/*Titulo principal */
+
+h1 {
+    color: #6B4E83;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/*Subtítulo */
+
+h2 {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/*Textos descritivos */
+
+p {
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Organização dos formulários */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/*Campos de entrada */
+
+input {
+    padding: 12px;
+    border: 1px solid #D8C9E5;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+/* Destaque ao clicar no campo */
+
+input:focus {
+    border-color: #6B4E83;
+}
+
+/* Aparência dos botões */
+
+button {
+    background-color: #6B4E83;
+    color: #ffffff;
+    padding: 12px;
+    border: none;
+    border: radius 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+
+button:hover{
+    background-color: #503762;
+}
+
+/* Aparência dos rótulos */
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #40364A;
+}
+
+/* Espaçamento dos campos */
+
+input {
+    margin-bottom: 5px;
+}
+
+/*Espaçamento interno do cartão de login */
+
+main section:first-child h1 {
+    margin-bottom: 20px;
+}
+
+main section:first-child p {
+    margin-bottom: 25px;
+}
+
+main section:first-child form {
+    margin-top: 20px;
+}
+
+/* Área da biblioteca */
+
+#biblioteca {
+    background-color: #FFFFFF;
+    width: 90%;
+    max-width: 700px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(64,54,74,0.12);
+}
+/* Titulo da biblioteca */
+
+#biblioteca h1 {
+    color: #6b4e83;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/*Subtítulos da biblioteca */
+#biblioteca h2 {
+    color: #6B4E83;
+    font-size: 20px;
+    text-align: left;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* Texto descritivo da biblioteca */
+
+#biblioteca p {
+    color:#6B6470;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+/*Área onde os livros serão exibidos */
+
+#listaLivros {
+    background-color: #F5F0E8;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+    min-height: 80px;
+}
+
+/* Texto inicial da lista */
+#listaLivros p {
+    color: #6B6470;
+    font-size: 14px;
+    text-align: center;
+    margin: 0;
+}
